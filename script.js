@@ -1,5 +1,5 @@
 let clear = document.querySelector('#clear-button');
-let Delete = document.querySelector('#delete-button');
+let remove = document.querySelector('#delete-button');
 let percent = document.querySelector('#percent-button');
 let one = document.querySelector('#one-button');
 let two = document.querySelector('#two-button');
@@ -49,7 +49,7 @@ nine.addEventListener('click', () => {
 zero.addEventListener('click', () => {
     display.value += '0';
 });
-Delete.addEventListener('click',() => {
+remove.addEventListener('click',() => {
     display.value =display.value.slice(0, -1);
 });
 clear.addEventListener('click',() => {
